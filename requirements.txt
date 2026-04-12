@@ -1,0 +1,17 @@
+yt-dlp
+requests
+python-dotenv
+schedule
+colorama
+tqdm
+flask
+google-auth-oauthlib
+google-api-python-client
+
+# ── AI Video Generation ───────────────────────────────────────────────────────
+openai
+gtts
+mutagen
+moviepy
+Pillow
+numpy
